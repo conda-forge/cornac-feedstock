@@ -1,6 +1,6 @@
 {% set name = "cornac" %}
-{% set version = "3.3.0" %}
-{% set sha256 = "28ced027cff8374b7f9572e1ef4ed9b0d29e05864a051be5b32c4729c5f155dd" %}
+{% set version = "3.3.1" %}
+{% set sha256 = "c33ffb9dcfd57b8be16cca3a484e1214dd9c6be03f6eb04a796af5eab7142b48" %}
 {% set build = 0 %}
 
 
